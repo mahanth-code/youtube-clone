@@ -1,0 +1,47 @@
+.side-bar{
+    position: fixed;
+    background-color: white;
+    left: 0;
+    bottom: 0;
+    top: 56px;
+    width:72px;
+    border-right: 1px solid rgb(225, 225, 225) ;
+    z-index: 101;
+}
+.side-bar-link{
+    font-family: roboto;
+    font-size: 10px;
+    height: 74px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    cursor: pointer;
+    align-items: center;
+}
+.side-bar-link:hover{
+    background-color: rgb(235, 235, 235)
+}
+.side-img{
+    padding: 5px;
+    width: 25px;
+}
+.noti-div{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+}
+.noti-num{
+      position: absolute;
+      top:-2px;
+      right:-5px;
+      font-size:10px;
+      font-family: roboto;
+      font-weight: bold;
+      background-color: rgb(210, 0, 0);
+      color: white;
+      border-radius: 10px;
+      width: 5px;
+      padding: 2px 6px 2px 6px;
+      border: 1px solid white;
+}
+
